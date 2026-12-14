@@ -1,0 +1,21 @@
+{
+  "name": "express-js-d30-examples",
+  "version": "1.0.0",
+  "description": "Day 30 Express.js Introduction Code Examples & CRUD API",
+  "main": "06-complete-crud-api.js",
+  "scripts": {
+    "prog1": "node 01-basic-express-server.js",
+    "prog2": "node 02-http-methods-crud.js",
+    "prog3": "node 03-route-and-query-parameters.js",
+    "prog4": "node 04-request-body-json.js",
+    "prog5": "node 05-response-methods-status-codes.js",
+    "prog6": "node 06-complete-crud-api.js",
+    "dev": "nodemon 06-complete-crud-api.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
